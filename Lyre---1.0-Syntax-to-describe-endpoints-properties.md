@@ -1,5 +1,3 @@
-# Lyre - 1.0 Syntax to describe endpoints properties
-
 ## Endpoint [ENTRY]
 
 * METHOD /PATH or ALIAS:
