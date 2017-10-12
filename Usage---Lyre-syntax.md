@@ -4,23 +4,18 @@
     - Definition: Endpoint entry, mandatory and unique.
     - When found duplicated entries, only the first occurrence will be processed.
 
-    #### examples:    
-        YAML:
-        
+#### examples:    
+    YAML:
         GET /path/yaml:
-            ...
-            
+            ...   
         Endpoint YAML:
             ...
          
-         
-        JSON:
-        
+    JSON:    
         {
             "POST /path/json" : {
                 ... 
             },  
-        
             "Endpoint JSON" : {
                ...
             }
