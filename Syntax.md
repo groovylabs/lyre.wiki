@@ -79,17 +79,6 @@ ___
     >     JSON:
     >       "consumes": "{'data':'123'}"
 
-* **idle | timeout:** _(Optional)_
-    > Idle property allows to set delay (milliseconds) at endpoint response.  
-    >#### examples:  
-    >     YAML:  
-    >       idle: 1000
-    >       timeout: 1500
-    >       
-    >     JSON:
-    >       "idle": 2000
-    >       "timeout": 2500
-
 ___
 #### Endpoint [RESPONSE]
 
@@ -116,17 +105,49 @@ ___
                ...
             }
         }
-        
-// TODO response properties
 
-GET /path:
-    path:
-    method:
-    header:
+___
+#### Endpoint [PROPERTY]
+
+* **property | properties**: _(Optional)_
+    - Definition: Endpoint properties.
+    #### examples:    
+        YAML:
+        
+        property:
+            ...
+            
+        properties:
+            ...
+         
+         
+        JSON:
+        
+        {
+            "property" : {
+                ... 
+            },  
+        
+            "properties" : {
+               ...
+            }
+        }
+
+* **idle | timeout:** _(Optional)_
+    > Idle property allows to set delay (milliseconds) at endpoint response.  
+    >#### examples:  
+    >     YAML:  
+    >       idle: 1000
+    >       timeout: 1500
+    >       
+    >     JSON:
+    >       "idle": 2000
+    >       "timeout": 2500
+
+
+// TODO
+header:
         custom_key:
-    consumes:
-    data: 'as string'
-    idle: in milisseconds (timeout)
     response(s):
         200:
             header:
