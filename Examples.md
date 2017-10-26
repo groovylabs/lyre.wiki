@@ -1,4 +1,4 @@
-In this file you will found some examples to create your own endpoints.
+In this file you will found some examples to create your own endpoints. If you have questions about how our syntax works, check [here](https://github.com/groovylabs/lyre/wiki/Syntax).
 
 Endpoint written as little as possible:
 
