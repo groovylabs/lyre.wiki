@@ -1,1 +1,1 @@
-Welcome to the lyre wiki!
+## Welcome to our wiki!
