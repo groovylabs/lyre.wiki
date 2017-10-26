@@ -69,4 +69,4 @@ Following the above when reporting a bug will increase the chances of the team r
 > causing the bug, and potential solutions (and your opinions on their
 > merits).
 
-_Report a Bug page cloned from [Bower](https://github.com/bower/bower/wiki/Report-a-Bug) and modified. All credits to its writers/contributors_
+_Report a Bug page cloned from [Bower](https://github.com/bower/bower/wiki/Report-a-Bug) and modified. All credits to its writers/contributors._
