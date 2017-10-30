@@ -7,7 +7,7 @@ To run jar, you need clone and build Lyre project. To do this, follow this steps
 ___ 
 #### Run jar
 
-You can customize your configurations with jar, below is the configuration list we accept (plus [Spring properties](https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)):
+You can customize the configuration, below is all the acceptable parameters (+[Spring properties](https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)):
 
 ```
     java -jar -Dlyre.scan-path=<path-to-lyre-files> \ 
@@ -18,5 +18,5 @@ You can customize your configurations with jar, below is the configuration list 
     -Dlyre.application-path=<string> \
     -Dlyre.file-format=<string> \
     -Dlyre.debug=<boolean> \
-    lyre-<lyre-version>.jar
+    lyre-<lyre-version>-standalone.jar
 ```
