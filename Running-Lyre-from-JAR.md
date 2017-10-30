@@ -3,7 +3,7 @@
 To run jar, you need clone and build Lyre project. To do this, follow this steps:
 - `git clone https://github.com/groovylabs/lyre.git`
 - `cd lyre`
-- `mvn install -P release-jar`
+- `./mvnw install`
 ___ 
 #### Run jar
 
@@ -15,9 +15,8 @@ You can customize your configurations with jar, below is the configuration list 
     -Dlyre.enable-live-reload=<boolean> \
     -Dlyre.port=<integer> \
     -Dlyre.context-path=<string> \
-    -Dlyre.api-path=<string> \
+    -Dlyre.application-path=<string> \
     -Dlyre.file-format=<string> \
-    -Dlyre.enable-swagger-doc=<boolean> \
     -Dlyre.debug=<boolean> \
     lyre-<lyre-version>.jar
 ```
