@@ -26,7 +26,7 @@ ___
 You can input your custom configuration with environment variable too, like this command:
 
 ```
-docker run -p <your-port>:8080 -v <host-path>:/lyre/endpoints \
+docker run -p <your-port>:8080 -v <host-path>:/lyre/shared \
     -e 'LYRE_ENABLE_LIVE_RELOAD=<boolean>' \
     -e 'LYRE_CONTEXT_PATH=<string>' \
     -e 'LYRE_APPLICATION_PATH=<string>' \
