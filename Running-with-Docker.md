@@ -17,7 +17,7 @@ ___
 
 If you want to change the default configuration, just create a new configuration inside a **shared folder with the suffix .properties** and use this command:
 
-`docker run -p <your-port>:8080 -v <host-path>:/lyre/shared -e 'SPRING_CONFIG_LOCATION=/lyre/shared/<custom-file>.properties' -it groovylabs/lyre`
+`docker run -p <your-port>:8080 -v <your-path>:/lyre/shared -e 'SPRING_CONFIG_LOCATION=/lyre/shared/<custom-file>.properties' -it groovylabs/lyre`
 
 Remember, don't change the application port neither spring active profile. We use a particular Docker configuration/profile.
 ___ 
