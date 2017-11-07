@@ -5,8 +5,8 @@ ___
 #### Installation
 
 * Pull our image from [DockerHub](https://hub.docker.com/)
-    - Latest (stable) version: `docker pull groovylabs/lyre:latest`
-    - Nightly (develop) version: `docker pull groovylabs/lyre:nightly`
+    - Stable version: `docker pull groovylabs/lyre`
+    - Development version: `docker pull groovylabs/lyre:nightly`
 
 * You also can build the image locally
     - `git clone https://github.com/groovylabs/lyre.git`
